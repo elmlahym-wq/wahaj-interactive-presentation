@@ -4,7 +4,7 @@
 
 ![Wahaj — Every idea has a spark](docs/cover.svg)
 
-[Live presentation](https://wahaj-team-presentation.peachypearl17.chatgpt.site/english/index.html) · [My portfolio](https://mohamed-creative-portfolio.peachypearl17.chatgpt.site)
+[Live presentation](https://elmlahym-wq.github.io/wahaj-interactive-presentation/) · [My portfolio](https://mohamedelmalahi.is-a.dev/)
 
 A 29-slide interactive brand presentation connecting Wahaj’s creative identity with A2Z Academy’s practical learning story. The professional English edition preserves the original design, graphics, animation and embedded films, while removing personal photographs and internal humor.
 
@@ -26,7 +26,6 @@ I designed and developed the complete presentation, including its visual languag
 ## Run locally
 
 ```bash
-python3 tools/download_assets.py
 python3 -m http.server 8000
 ```
 
